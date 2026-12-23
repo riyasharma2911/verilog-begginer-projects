@@ -1,19 +1,24 @@
-# verilog-begginer-projects
-My begginer verilog programs and digital logic design experiments.
-## AND Gate – Verilog
+## Files Included
 
-### Description
-Designed and simulated a basic AND gate using Verilog HDL.
+- `and_gate.v` – Verilog code for the AND gate.
+- `and_gate_tb.v` – Testbench to verify the AND gate.
+- `and_gate_simulation.png` – Simulation results.
 
-### Truth Table
+## Truth Table
 
-| A | B | Output Y |
-|---|---|---|
+| A | B | Output (Y) |
+|---|---|------------|
 | 0 | 0 | 0 |
 | 0 | 1 | 0 |
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-### Simulation Output
+## Tools Used
 
-![AND Gate Simulation](and_gate_simulation.png)
+- Verilog HDL
+- Digital Logic Design
+- Verilog Simulator
+
+## Learning Outcome
+
+Learned how to design a basic logic gate using Verilog HDL and verify its functionality through simulation.
